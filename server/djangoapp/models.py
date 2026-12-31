@@ -28,4 +28,4 @@ class CarModel(models.Model):
     dealer_id = models.IntegerField(default=0)
 
     def __str__(self):
-        return self.name
+        return f"{self.car_make} - {self.name}"
